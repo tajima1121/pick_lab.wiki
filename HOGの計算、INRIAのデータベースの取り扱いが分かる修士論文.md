@@ -1,0 +1,1 @@
+* [https://waseda.repo.nii.ac.jp/?action=pages_view_main&active_action=repository_view_main_item_detail&item_id=20103&item_no=1&page_id=13&block_id=21 HOG 付加特徴を用いた人物全身像検出] 早稲田大学大学院 基幹理工学研究科 情報理工学専攻 高柳雄太郎
