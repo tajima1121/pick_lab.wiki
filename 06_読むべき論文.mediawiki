@@ -1,0 +1,32 @@
+=はじめに=
+論文を日常的に書く研究者であれば、自分のオリジナリティを適切に主張するために、最新の論文を数多く読むことも一つの有効な方法です。
+
+しかし、学生にとって、最新かもしれないが雑多な論文を読むことは必ずしもよい事ではないと、私は考えています。なぜなら、最新の雑多な論文の大多数は数回（場合によっては1回）も引用されることなく忘れ去られてゆくからです。そのような論文を読むより、少し古くても世の中に大きな影響を与えた論文を読む方が、ずっと役に立ちます。
+
+人工知能の論文は、研究室の教科書「人工知能序説」の引用文献がよい手引きです。
+
+ここに掲げる論文は、今研究室で取り組んでいるテーマに直接関わる、読む価値のある論文です。
+
+そして、これら何度でも読み返す価値のある論文の翻訳も行なってゆきます。
+
+= 論文リスト =
+== 推薦/E-FOV ==
+* [http://www.max.hi-ho.ne.jp/kindo/sail_files/references/PR-Projects/1999-66_PageRank.pdf The PageRank Citation Ranking:Bringing Order to the Web], Page, Lawrence and Brin, Sergey and Motwani, Rajeev and Winograd, Terry (1999), Googleの出発点となった論文です。ラリー・ペイジ、セルゲイ・ブリンの両氏がスタンフォード大の修士の時（1997年）に書いたものをちゃんと書き直したものです。ホームページの価値をそのページに向けて貼られているリンクで評価するというアイデアは、当時の自分の目指していた方向とは違うと思いつつも、検索語に依存しない評価方法として強い印象を受けました（金道）。
+** [http://www.max.hi-ho.ne.jp/kindo/sail_files/references/PR-Projects/DeeperInsidePageRank2004.pdf Deeper Inside PageRank], Amy N. Langville and Carl D. Meyer (2004), Internet Mathematics Vol. 1, No. 3: 335-380
+* [http://www.max.hi-ho.ne.jp/kindo/sail_files/references/PR-Projects/GroupLens94.pdf GroupLens: an open architecture for collaborative filtering of netnews], P Resnick, N Iacovou, M Suchak, P Bergstrom (1994) Amazonの推薦システムのベースとなった論文です。人の集団を考えて、その集団内で起きたイベントを使って同じ集団に属する他の人へサービスを横に展開するというアイデアは、大規模電子商取引のコア技術になっています（金道）。
+** GroupLens: applying collaborative filtering to Usenet news, JA Konstan, BN Miller, D Maltz, JL Herlocker (1997)
+** [http://www.max.hi-ho.ne.jp/kindo/sail_files/references/PR-Projects/GroupLensWS98-08-016.pdf Recommender systems: A grouplens perspective], JA Konstan, J Riedl, A Borchers, JL Herlocker (1998)
+** Normalization-based Neighborhood Model for Cold Start Problem in Recommendation System, A Zahid, NM Sharef, A Mustapha (2017)
+* [http://www.max.hi-ho.ne.jp/kindo/sail_files/references/PR-Projects/03_4_ijcai97.pdf Adaptive personal information filtering system that organizes personal profiles automatically], T Kindo, et.al. (1997) 何がほしいと言えなくても、それが好き嫌いはすぐ言えることを利用して広範囲の検索を実現する技術です。大規模統計に検索の革新を求める当時のトレンドに対して、プライバシー保護の観点から端末側に実装可能な検索技術とその連携を目指したものです（金道）（佐治さんによる翻訳あり）。
+** ICONIP98, T Kindo, et. al.
+
+== Computer vision (CV) ==
+* SIFT: [http://www.max.hi-ho.ne.jp/kindo/sail_files/references/CV-Projects/Lowe2004_Article_DistinctiveImageFeaturesFromSc.pdf Distinctive Image Features from Scale-Invariant Keypoints], DAVID G. LOWE (2004)
+** Deep neural networkに頼らない方法で、エッジのヒストグラムという統計的特徴量を提案した最初の論文（特許権は今年切れた）（金道）。
+* HoG:[http://www.max.hi-ho.ne.jp/kindo/sail_files/references/CV-Projects/hog_cvpr2005.pdf Histograms of Oriented Gradients for Human Detection], Navneet Dalal, Bill Triggs (2005)
+* SURF:[http://www.max.hi-ho.ne.jp/kindo/sail_files/references/CV-Projects/CVIU-HB-08.pdf Speeded-Up Robust Features (SURF)], Herbert Bay, Andreas Ess, Tinne Tuytelaars, Luc Van Gool (2008),
+** 実用性を考えたSIFTの高速版（トヨタ自動車とルーバン大とが特許を持つ）（金道）
+* Viola-Jones: [http://www.max.hi-ho.ne.jp/kindo/sail_files/references/CV-Projects/Viola-Jones2004_Article_RobustReal-TimeFaceDetection.pdf Robust Real-Time Face Detection], PAUL VIOLA and MICHAEL J. JONES (2003)
+** 識別性能が低い識別器を多数使い、それに機械学習を組み合わせて高性能が得られることを実証した論文。学習には非常に時間がかかるが、学習が終わった後の識別に必要な計算時間は非常に短いという特徴があり、自動車分野での歩行者認識などへの実用化事例がある（金道）。
+* [http://www.max.hi-ho.ne.jp/kindo/sail_files/references/CV-Projects/lecun-89e.pdf Backpropagation applied to handwritten zip code recognition], Y LeCun, B Boser, JS Denker, D Henderson (1989) いわゆる深層学習の画像応用のものとして有名な論文。深層学習の特徴量「発見」など、30年以上前の研究成果だと理解できる（金道）。
+** [http://www.max.hi-ho.ne.jp/kindo/sail_files/references/CV-Projects/lecun-iscas-10.pdf Convolutional networks and applications in vision],Y LeCun, K Kavukcuoglu (2010)
