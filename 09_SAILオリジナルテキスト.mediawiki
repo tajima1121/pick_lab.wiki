@@ -1,0 +1,11 @@
+=はじめに=
+SAILオリジナルテキストは、'''初学者にすぐに役立つ'''ことを重視している。その分、厳密さは重視していないことを断っておく。
+
+=研究活動=
+* [http://www.max.hi-ho.ne.jp/kindo/sail_files/WebServer_text.pdf Webサーバ入門]
+* [http://www.max.hi-ho.ne.jp/kindo/sail_files/CPP_text.pdf プログラムの構造化入門]
+* [http://www.max.hi-ho.ne.jp/kindo/sail_files/LectureNoteOnProfiling.pdf レクチャーノート（プロファイリング）]
+* [http://www.max.hi-ho.ne.jp/kindo/sail_files/ParticleFilter.pdf パーティクルフィルタを使って自動車の位置推定する]
+
+=進路開発活動=
+* [http://www.max.hi-ho.ne.jp/kindo/sail_files/howtowriteESver3.pdf エントリーシートの書き方]
